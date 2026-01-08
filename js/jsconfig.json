@@ -1,0 +1,30 @@
+{
+    "compilerOptions": {
+        "module": "es2020",
+        "target": "es2020",
+        "lib": [
+            "es2020",
+            "dom",
+            "es5"
+        ],
+        "checkJs": true,
+        "strict": false,
+        "esModuleInterop": true,
+        "paths": {
+            "*": [
+                "./*",
+                "./types/*"
+            ]
+        }
+    },
+    "include": [
+        "./**/*.js",
+        "./lunalite-pixi-mz.d.ts",
+        "./plugins/**/*.js",
+        "../js/plugins/**/*.js"
+    ],
+    "exclude": [
+        "node_modules",
+        "www"
+    ]
+}
