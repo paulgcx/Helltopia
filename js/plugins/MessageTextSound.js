@@ -12,7 +12,8 @@
  * @author Mr Paul
  * @url
  * 
- * @help [version 1.0]
+ * @help [Version 1.0.1] Refactorizado y optimizado
+ * [Version 1.0.0] Plugin Lanzado
  * Este plugin añade sonidos cuando aparece un texto en los diálogos.
  * 
  * @param soundEffect
